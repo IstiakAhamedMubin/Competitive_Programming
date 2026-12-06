@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "hash-table",
+    "name": "Hash Table",
+    "tagId": "6"
+  },
+  "updatedAt": "2026-12-06T11:49:11.293Z",
+  "problems": [
+    {
+      "frontendId": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "problemName": "0001-two-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum/",
+      "folderPath": "leetcode/Arrays/0001-two-sum/",
+      "readmePath": "leetcode/Arrays/0001-two-sum/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0001-two-sum.c",
+          "path": "leetcode/Arrays/0001-two-sum/0001-two-sum.c",
+          "sha": "fa513f0a2467de5f097b28068f4e670610793e13",
+          "lastSyncedAt": "2026-12-06T11:49:11.293Z"
+        }
+      ]
+    }
+  ]
+}
