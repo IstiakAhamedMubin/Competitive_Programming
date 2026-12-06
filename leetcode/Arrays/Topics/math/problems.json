@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "math",
+    "name": "Math",
+    "tagId": "8"
+  },
+  "updatedAt": "2026-12-06T11:48:41.593Z",
+  "problems": [
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "leetcode/Arrays/0258-add-digits/",
+      "readmePath": "leetcode/Arrays/0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0258-add-digits.cpp",
+          "path": "leetcode/Arrays/0258-add-digits/0258-add-digits.cpp",
+          "sha": "2c359311f010f6eaa835376bdfcc1c1bad0f66f2",
+          "lastSyncedAt": "2026-12-06T11:48:41.593Z"
+        }
+      ]
+    }
+  ]
+}
