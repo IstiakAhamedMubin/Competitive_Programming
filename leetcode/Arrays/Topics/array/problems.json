@@ -2,8 +2,30 @@
   "version": 1,
   "topic": {
     "slug": "array",
-    "name": "Array"
+    "name": "Array",
+    "tagId": "5"
   },
-  "updatedAt": "2026-12-06T11:48:52.283Z",
-  "problems": []
+  "updatedAt": "2026-12-06T11:49:00.380Z",
+  "problems": [
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "leetcode/Arrays/0136-single-number/",
+      "readmePath": "leetcode/Arrays/0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0136-single-number.cpp",
+          "path": "leetcode/Arrays/0136-single-number/0136-single-number.cpp",
+          "sha": "3b671424954e781dfab21f62bd0c7997d5c4b3c5",
+          "lastSyncedAt": "2026-12-06T11:49:00.380Z"
+        }
+      ]
+    }
+  ]
 }
